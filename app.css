@@ -810,6 +810,10 @@ body:has(.mg-fetch) .dpad,body:has(.mg-scent) .dpad,body:has(.mg-scent) .act{z-i
 /* spuštěno z plochy: obsah se vyhne výřezu displeje */
 @media (display-mode: fullscreen), (display-mode: standalone){ body{background:#0c0806} }
 
+/* mezitext mezi kapitolami: text má vlastní řádek nad patičkou s tlačítkem, nic se nepřekrývá */
+.il-text{max-height:5.6em;overflow:auto}.il-foot{min-height:44px}.il-foot .sp-ok{flex:none}
+@media (max-height:520px){.il-text{max-height:4.3em}}
+
 /* =========================================================
    MINIHRY 2 – stavebnice: titulek, odpočet, HUD, odměna,
    nastavení a sbírka pokladů
