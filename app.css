@@ -801,6 +801,15 @@ body:has(.mg-fetch) .dpad,body:has(.mg-scent) .dpad,body:has(.mg-scent) .act{z-i
 .mg2-reward .rw-ok.corner-ok{opacity:0;transform:translateY(8px)}.mg2-reward .rw-ok.corner-ok.ready{opacity:1;transform:none}
 .mg2-reward.out .rw-ok{opacity:0!important}
 
+/* hlavní menu: nastavení, zvuk, celá obrazovka a skóre vpravo nahoře – dole zůstanou jen velká tlačítka, nic se nepřekrývá */
+.menu-foot,.menu-foot[class]{top:max(12px,calc(env(safe-area-inset-top) + 8px))!important;bottom:auto!important;right:max(16px,calc(env(safe-area-inset-right) + 12px))!important;gap:10px}
+.menu-foot .snd svg{width:18px;height:18px}
+.fs-card{max-width:min(460px,80vw);text-align:left}.fs-card h3{margin:0 0 10px;font:700 22px/1.2 var(--fd,Georgia,serif)}
+.fs-card ol{margin:0;padding-left:20px;display:grid;gap:8px;font:15px/1.4 system-ui,sans-serif}
+.fs-share{display:inline-block;width:20px;height:20px;vertical-align:-4px}.fs-share svg{width:100%;height:100%}
+/* spuštěno z plochy: obsah se vyhne výřezu displeje */
+@media (display-mode: fullscreen), (display-mode: standalone){ body{background:#0c0806} }
+
 /* =========================================================
    MINIHRY 2 – stavebnice: titulek, odpočet, HUD, odměna,
    nastavení a sbírka pokladů
