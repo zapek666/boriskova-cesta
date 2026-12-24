@@ -1096,3 +1096,5 @@ body:has(.mg) .hud-tl,body:has(.kar-dist) .hud-tl{opacity:0;transition:opacity .
 
 /* prohlížeč bez grafické karty: rozostření a stínování rozhraní počítá procesor – vypnout */
 .soft-gpu *,.soft-gpu *::before,.soft-gpu *::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important;text-shadow:none!important}
+
+.menu-foot .vo-credit{position:absolute;top:100%;right:0;margin-top:4px;font-size:10px;opacity:.65;white-space:nowrap}.vo-credit a{color:inherit}
