@@ -1086,3 +1086,9 @@ body:has(.mg) .hud-tl,body:has(.kar-dist) .hud-tl{opacity:0;transition:opacity .
 @media (max-height:420px){.help-card{padding:12px 16px}.hc-faces .hf{width:42px;height:42px}.hc-goal{font-size:14px}.hc-steps li{font-size:13px}}
 /* nízký displej telefonu na šířku: karta pokladu se celá vejde nad tlačítko v rohu */
 @media (max-height:560px){.rw-card{max-height:90vh;padding:10px 16px 12px;gap:2px}.rw-art{width:min(120px,24vh)!important;height:min(120px,24vh)!important}.rw-name{font-size:clamp(20px,6vh,28px)!important;line-height:1.05}.rw-from{font-size:13px!important}.rw-stars i{width:26px;height:26px}.rw-kick{font-size:11px}}
+/* krtčí chodbičky: cíl a nalezené drobnosti */
+.mg-mole .ml-goal{position:absolute;left:max(14px,calc(env(safe-area-inset-left) + 10px));top:max(12px,env(safe-area-inset-top));display:flex;align-items:center;gap:8px;padding:6px 12px 6px 8px;border-radius:999px;font:700 14px/1 system-ui,sans-serif;color:#ffe9b8}
+.mg-mole .ml-goal .ml-k{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,210,120,.18);font-size:15px}.mg-mole .ml-goal .ml-k svg{width:18px;height:18px}
+.mg-mole.back .ml-goal{color:#bff0c8;box-shadow:0 0 0 2px rgba(140,230,160,.5);animation:dangerPulse 1.2s infinite}
+.mg-mole .ml-found{position:absolute;right:max(14px,calc(env(safe-area-inset-right) + 10px));top:calc(max(12px,env(safe-area-inset-top)) + 54px);display:flex;gap:6px;padding:6px 8px;border-radius:999px}
+.mg-mole .ml-found i{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,230,170,.45)}.mg-mole .ml-found i.on{background:#f2c84a;border-color:#f2c84a;box-shadow:0 0 8px #f2c84a}
