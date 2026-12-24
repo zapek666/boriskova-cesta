@@ -1093,3 +1093,6 @@ body:has(.mg) .hud-tl,body:has(.kar-dist) .hud-tl{opacity:0;transition:opacity .
 .mg-mole.back .ml-goal{color:#bff0c8;box-shadow:0 0 0 2px rgba(140,230,160,.5);animation:dangerPulse 1.2s infinite}
 .mg-mole .ml-found{position:absolute;right:max(14px,calc(env(safe-area-inset-right) + 10px));top:calc(max(12px,env(safe-area-inset-top)) + 54px);display:flex;gap:6px;padding:6px 8px;border-radius:999px}
 .mg-mole .ml-found i{width:16px;height:16px;border-radius:50%;border:2px solid rgba(255,230,170,.45)}.mg-mole .ml-found i.on{background:#f2c84a;border-color:#f2c84a;box-shadow:0 0 8px #f2c84a}
+
+/* prohlížeč bez grafické karty: rozostření a stínování rozhraní počítá procesor – vypnout */
+.soft-gpu *,.soft-gpu *::before,.soft-gpu *::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important;text-shadow:none!important}
