@@ -1098,3 +1098,4 @@ body:has(.mg) .hud-tl,body:has(.kar-dist) .hud-tl{opacity:0;transition:opacity .
 .soft-gpu *,.soft-gpu *::before,.soft-gpu *::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important;text-shadow:none!important}
 
 .menu-foot .vo-credit{position:absolute;top:100%;right:0;margin-top:4px;font-size:10px;opacity:.65;white-space:nowrap}.vo-credit a{color:inherit}
+.gloom-veil{position:absolute;inset:0;pointer-events:none!important;opacity:0;background:radial-gradient(ellipse at 50% 58%,rgba(4,8,12,0) 34%,rgba(4,8,12,.3) 74%,rgba(3,5,8,.68) 100%)}
